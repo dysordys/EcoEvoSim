@@ -1,7 +1,7 @@
 # Two-patch model: evolutionary branching driven by spatial heterogeneity.
 #
-# This is a spatially-structured extension of the basic cancer growth model. The
-# two patches differ in their optimal phenotype, so clone i's local growth in
+# This is a spatially-structured extension of the basic growth model. The two
+# patches differ in their optimal phenotype, so clone i's local growth in
 # patch k peaks at the patch optimum y[k]. Local competition within a patch is
 # density-dependent (the `-sum(n[i,k] ...)` term), and clones disperse symmetrically
 # between the patches at rate `mu`. The `structuredModel` helper provides the extra

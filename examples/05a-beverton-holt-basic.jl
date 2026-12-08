@@ -1,16 +1,15 @@
-# Multispecies Beverton-Holt model: cancer cell competition in discrete time.
+# Multispecies Beverton-Holt model: resource competition in discrete time.
 #
-# A discrete-time analog of the cancer cell competition model
-# (03-cancer-cell-competition.jl). Instead of a differential equation, the
-# population is advanced by a difference equation that gives n_i(t+1) directly,
-# the multispecies Beverton-Holt map:
+# A discrete-time analog of the basic niche model (03-basic-niche.jl). Instead
+# of a differential equation, the population is advanced by a difference equation
+# that gives n_i(t+1) directly, the multispecies Beverton-Holt map:
 #
-#      n_i(t + 1) = n_i(t) * (b_i + 1) / (1 + sum_j A_ij n_j(t))
+#      n_i(t + 1) = n_i(t) * (b_i + 1) / (1 + Σ_j A_ij n_j(t))
 #
 # As before, `growthFn` is the quadratic intrinsic growth rate (peaking at z = 0)
 # and `kernelFn` is a Gaussian competition kernel in which similar phenotypes
 # compete more strongly. Both are evaluated once per ecological phase via
-# `precompute`: the per-clone growth rates `b` and the full interaction matrix `A`.
+# `precompute`: the per-species growth rates `b` and the full interaction matrix `A`.
 # Here this makes a substantial reduction in the execution time. A discrete-time
 # solver is selected by the `FunctionMap()` algorithm; `maxTime = 20000` is then
 # a number of iteration steps rather than a continuous duration.
