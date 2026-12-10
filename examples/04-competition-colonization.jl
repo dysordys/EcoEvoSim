@@ -1,7 +1,7 @@
 # Competition-colonization tradeoff: hierarchical coexistence.
 #
 # A generalized Lotka-Volterra model encoding the competition-colonization
-# tradeoff model. The evolving trait `z` is proliferation capacity: high z
+# tradeoff model. The evolving trait `z` is growth capacity: high z
 # means fast population growth, low z means a superior competitor. The sigmoid
 # `Q` rises smoothly from 0 to 1 around its inflection point. `growthFn` makes
 # the intrinsic growth rate increase monotonically with z while pinning b(0) = 0

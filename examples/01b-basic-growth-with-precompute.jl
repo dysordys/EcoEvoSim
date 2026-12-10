@@ -1,4 +1,4 @@
-# Basic growth, with precompute (same model as 01a-basic-cancer-growth.jl).
+# Basic growth, with precompute (same model as 01a-basic-growth.jl).
 #
 # Identical dynamics to 01a, but the intrinsic growth rate `1 - z_i^2`, which
 # stays constant throughout an ecological phase, is computed once per phase via

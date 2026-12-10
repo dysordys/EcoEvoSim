@@ -281,10 +281,10 @@ for the full catalogue of available solvers.
 
 See the `examples/` directory for more detailed demonstrations:
 
-- `01a-basic-cancer-growth.jl`: Directional evolution of a single trait toward an
-environmental optimum, in a logistic cancer-growth model. The trait evolves
+- `01a-basic-growth.jl`: Directional evolution of a single trait toward an
+environmental optimum, in a logistic growth model. The trait evolves
 monotonically, with no evolutionary branching.
-- `01b-basic-cancer-growth-with-precompute.jl`: The same model as `01a`, but using
+- `01b-basic-growth-with-precompute.jl`: The same model as `01a`, but using
 the `precompute` helper to evaluate the constant intrinsic growth rate once per
 ecological phase instead of at every integration step.
 - `02a-two-patch.jl`: A spatially structured (two-patch) version in which
@@ -294,12 +294,12 @@ suppresses the branching.
 - `02b-two-patch-with-explicit-resource.jl`: The same as `02a`, but with the
 limiting resource tracked explicitly (one resource per patch, via `auxDynamics`).
 The parameters are chosen so it reproduces the implicit-resource model.
-- `03-cancer-cell-competition.jl`: A generalized Lotka-Volterra model with a
+- `03-basic-niche.jl`: A generalized Lotka-Volterra model with a
 Gaussian competition kernel, built with the `lotkaVolterra` helper. A single
-ancestor branches repeatedly into a community of coexisting clones. Shown in both
+ancestor branches repeatedly into a community of coexisting species. Shown in both
 1D and 2D trait spaces, and demonstrates the interactive plotting option.
-- `04-competition-proliferation.jl`: A competition-proliferation (competition-
-colonization) tradeoff model that yields a hierarchically structured community.
+- `04-competition-colonization.jl`: A competition-colonization tradeoff model that
+yields a hierarchically structured community.
 Uses steady-state integration via `DynamicSS`.
 - `05a-beverton-holt-basic.jl`: A discrete-time analog of `03` using the
 multispecies Beverton-Holt map, selected via the `FunctionMap()` algorithm, with
@@ -309,6 +309,10 @@ ecological phase to a fixed point using the `DiscreteSS()` algorithm.
 - `06-environmental-variation.jl`: Evolutionary branching driven by a fluctuating,
 two-season environment (a storage-effect model). An unstructured model with
 explicit time dependence; a single ancestor branches into two season specialists.
+- `07-two-guilds.jl`: Predator-prey coevolution, with two guilds connected by trait
+matching. Guild membership is encoded as a fixed trait component, and a custom
+mutation generator keeps mutants in their parent's guild. Both prey and predators
+undergo evolutionary branching; the results are plotted with one panel per guild.
 
 
 
