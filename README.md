@@ -306,13 +306,13 @@ multispecies Beverton-Holt map, selected via the `FunctionMap()` algorithm, with
 `precompute` for the growth rates and interaction matrix.
 - `05b-beverton-holt-steadystate.jl`: The same as `05a`, but iterating each
 ecological phase to a fixed point using the `DiscreteSS()` algorithm.
-- `06-environmental-variation.jl`: Evolutionary branching driven by a fluctuating,
-two-season environment (a storage-effect model). An unstructured model with
-explicit time dependence; a single ancestor branches into two season specialists.
-- `07-two-guilds.jl`: Predator-prey coevolution, with two guilds connected by trait
+- `06-two-guilds.jl`: Predator-prey coevolution, with two guilds connected by trait
 matching. Guild membership is encoded as a fixed trait component, and a custom
 mutation generator keeps mutants in their parent's guild. Both prey and predators
 undergo evolutionary branching; the results are plotted with one panel per guild.
+- `07-environmental-variation.jl`: Evolutionary branching driven by a fluctuating,
+two-season environment (a storage-effect model). An unstructured model with
+explicit time dependence; a single ancestor branches into two season specialists.
 
 
 
